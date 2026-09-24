@@ -9,9 +9,10 @@ I'm an undergraduate student majoring in Electronic Information Engineering at [
 #### Education  
 **Beijing University of Posts and Telecommunications**, Majoring in Electronic Information Engineering (2023/9 ~ Present)
 
-- Weighted average: 87.9/100; rank: 7/63 (top 11%)
+- Weighted average: 88.66/100; rank: 7/68 (top 10.3%)
 - Selected courses: Engineering Mathematics, Signals and Systems, Communication Principles, Computer Networks, Computer Graphics
 
+**Southern University of Science and Technology**, Quasi ph. D student in Computer Science (2027/9 ~ )
 
 #### Research Interests  
 LLM Reasoning, Speculative Decoding, Controllable Text Generation, Multimodal Generation, Edge Computing
