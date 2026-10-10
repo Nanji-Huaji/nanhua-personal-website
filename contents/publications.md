@@ -2,9 +2,7 @@
 
 <div class="publication-tags"><span class="publication-tag publication-tag-status">Submitted to RTSS 2026</span><span class="publication-tag">LLM inference</span><span class="publication-tag">Speculative decoding</span></div>
 
-Peirong Zheng<sup>*</sup>, <strong>Tianyi Tian</strong><sup>*</sup>, Wenchao Xu, Haozhao Wang, Bin Xiao
-
-<sup>*</sup> Equal contribution.
+<strong>Tianyi Tian</strong><sup>, Peirong Zheng, Wenchao Xu, Haozhao Wang, Bin Xiao
 
 <details class="publication-abstract"><summary>Abstract</summary><p>Large language model (LLM) services are experiencing surging demand from end users. To meet this demand, cloud-end collaborative speculative decoding has emerged as a promising solution. However, its performance is bottlenecked by network conditions, particularly logits transmission. We observe that introducing an intermediate model at the edge can facilitate inference through hierarchical speculative decoding, which shifts most logits transmission to the edge-end link with typically superior network conditions. Simultaneously, it can reduce the verification overhead of the cloud LLM with minimal additional computational cost at the edge. Furthermore, building upon this framework, we identify two main challenges: 1) insufficient model affinity: the draft token acceptance rates among the three models are commonly low and vary with contexts, thereby undermining the overall acceleration; and 2) dynamic cloud-edge-end networks: static speculative decoding strategies fail to exploit high bandwidth or adapt to low bandwidth conditions. To address these challenges, we design a semantic-aware and network-aware mechanism through offline training, which predicts the draft token acceptance rate and dynamically determines the number of draft tokens and the top-k logits to upload. Ultimately, our proposed framework CEE-SD achieves up to 1.39x throughput speedup and a 62% reduction in communication latency compared to existing methods, while maintaining generation accuracy.</p></details>
 
