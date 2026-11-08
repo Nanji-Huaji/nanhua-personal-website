@@ -1,6 +1,6 @@
 #### CEE-SD: Cloud-edge-end Collaborative LLM Inference via Hierarchical Speculative Decoding
 
-<div class="publication-tags"><span class="publication-tag publication-tag-status">Submitted to RTSS 2026</span><span class="publication-tag">LLM inference</span><span class="publication-tag">Speculative decoding</span></div>
+<div class="publication-tags"><span class="publication-tag publication-tag-status">Preparing for Submission</span><span class="publication-tag">LLM inference</span><span class="publication-tag">Speculative decoding</span></div>
 
 <strong>Tianyi Tian</strong>, Peirong Zheng, Wenchao Xu, Haozhao Wang, Bin Xiao
 
@@ -14,15 +14,15 @@ Wenchao Xu, Jinyu Chen, Peirong Zheng, Xiaoquan Yi, **Tianyi Tian**, Wenhui Zhu,
 
 <details class="publication-abstract"><summary>Abstract</summary><p>Foundation model (FM) powered agent services are regarded as a promising solution to develop intelligent and personalized applications for advancing toward Artificial General Intelligence (AGI). To achieve high reliability and scalability in deploying these agent services, it is essential to collaboratively optimize computational and communication resources, thereby ensuring effective resource allocation and seamless service delivery. In pursuit of this vision, this paper proposes a unified framework aimed at providing a comprehensive survey on deploying FM-based agent services across heterogeneous devices, with the emphasis on the integration of model and resource optimization to establish a robust infrastructure for these services. Particularly, this paper begins with exploring various low-level optimization strategies during inference and studies approaches that enhance system scalability, such as parallelism techniques and resource scaling methods. The paper then discusses several prominent FMs and investigates research efforts focused on inference acceleration, including techniques such as model compression and token reduction. Moreover, the paper also investigates critical components for constructing agent services and highlights notable intelligent applications. Finally, the paper presents potential research directions for developing real-time agent services with high Quality of Service (QoS).</p></details>
 
-#### From Black Box to Controller: Inference-Time Steering of LLM via Feature Amplification
+#### [From Black Box to Controller: Inference-Time Steering of LLM via Feature Amplification](https://arxiv.org/abs/2610.25700)
 
-<div class="publication-tags"><span class="publication-tag publication-tag-status">Submitted to AAAI 2026</span><span class="publication-tag">LLM steering</span><span class="publication-tag">Feature amplification</span></div>
+<div class="publication-tags"><span class="publication-tag publication-tag-status">Preprint</span><span class="publication-tag">LLM steering</span><span class="publication-tag">Feature amplification</span></div>
 
 Keqi Chen, Zekai Sun, Yuhua Wen, **Tianyi Tian**, Xinyang Huang, Yingming Gao, Ya Li
 
 <details class="publication-abstract"><summary>Abstract</summary><p>Controlling the behavior of the language model (LM) during inference, such as adjusting toxicity, sentiment tendency, and degree of politeness, is crucial for natural language processing. In this work, we introduce NeuroSteer, a plug-and-play framework that facilitates the adjustment of the LM behavior without domain-specific training. NeuroSteer leverages a Sparse AutoEncoder (SAE) as an output controller, activating SAE neurons linked to target behaviors, extracting the corresponding feature residuals, and adding them to the model's hidden states to directly influence the generation process. This feature-space intervention amplifies the weight of target features in the latent representations, enabling precise control over the model's output distribution. NeuroSteer effectively alters the LM's stance, sentiment, toxicity, and politeness during inference, achieving SOTA performance across four datasets while maintaining a balance between generation quality and behavioral adjustments. Unlike fine-tuning, NeuroSteer enables fast domain adaptation by calculating activations on hundreds of examples in seconds, without the need for retraining. Furthermore, our work not only provides a possible task adaptation solution, but layer-wise interventions also provide deeper insights into the model's mechanisms, shedding light on how concepts are represented in the LM and how combining feature vectors influences behavior.</p></details>
 
-#### Mask-Guided Backtrack Decoding: Enabling Self-Correction in LLM Reasoning
+#### [Mask-Guided Backtrack Decoding: Enabling Self-Correction in LLM Reasoning](https://ieeexplore.ieee.org/abstract/document/11463831/)
 
 <div class="publication-tags"><span class="publication-tag publication-tag-status publication-tag-accepted">ICASSP 2026</span><span class="publication-tag">LLM reasoning</span><span class="publication-tag">Self-correction</span><span class="publication-tag">Decoding</span></div>
 
@@ -32,7 +32,7 @@ Huijun Lian, Keqi Chen, Zekai Sun, **Tianyi Tian**, Ziteng He, Yingming Gao, Ya 
 
 #### GMPC: A Multi-agent Generated Multimodal Psychological Counseling Dataset and Its Scalable Synthesizing Pipeline
 
-<div class="publication-tags"><span class="publication-tag publication-tag-status">Submitted to ACM MM</span><span class="publication-tag">Multimodal dialog</span><span class="publication-tag">Psychological counseling</span><span class="publication-tag">Data synthesis</span></div>
+<div class="publication-tags"><span class="publication-tag publication-tag-status">Preparing for Submission</span><span class="publication-tag">Multimodal dialog</span><span class="publication-tag">Psychological counseling</span><span class="publication-tag">Data synthesis</span></div>
 
 Zekai Sun, Keqi Chen, **Tianyi Tian**, Huijun Lian, Yuhua Wen, Yingming Gao, Ya Li
 
