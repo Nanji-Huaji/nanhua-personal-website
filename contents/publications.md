@@ -1,6 +1,6 @@
 #### CEE-SD: Cloud-edge-end Collaborative LLM Inference via Hierarchical Speculative Decoding
 
-<div class="publication-tags"><span class="publication-tag publication-tag-status">Preparing for Submission</span><span class="publication-tag">LLM inference</span><span class="publication-tag">Speculative decoding</span></div>
+<div class="publication-tags"><span class="publication-tag publication-tag-status">Preparing for ICDCS 2027</span><span class="publication-tag">LLM inference</span><span class="publication-tag">Speculative decoding</span></div>
 
 <strong>Tianyi Tian</strong>, Peirong Zheng, Wenchao Xu, Haozhao Wang, Bin Xiao
 

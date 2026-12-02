@@ -14,7 +14,6 @@ By the way, I'm also a member of [BYR Team](https://byr.team/)!
 - Weighted average: 88.66/100; rank: 7/68 (top 10.3%)
 - Selected courses: Engineering Mathematics, Signals and Systems, Communication Principles, Computer Networks, Computer Graphics
 
-**Southern University of Science and Technology**, Incoming Ph. D student in Computer Science (2027/9 ~ )
 
 #### Research Interests  
 LLM Reasoning, Speculative Decoding, Controllable Text Generation, Multimodal Generation, Edge Computing
